@@ -1,0 +1,1 @@
+# ogrenme-temelli-paragraf-32
